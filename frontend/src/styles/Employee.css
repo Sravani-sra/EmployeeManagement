@@ -1,0 +1,39 @@
+.employee-container{
+
+    padding:30px;
+
+}
+
+.employee-card{
+
+    background:white;
+
+    border-radius:8px;
+
+    padding:25px;
+
+    box-shadow:0 0 8px rgba(0,0,0,.2);
+
+}
+
+.employee-title{
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.form-label{
+
+    font-weight:600;
+
+}
+
+.required{
+
+    color:red;
+
+}

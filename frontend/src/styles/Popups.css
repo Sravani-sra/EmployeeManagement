@@ -1,0 +1,67 @@
+.popup-page {
+    padding: 25px;
+    background: #eef3f8;
+    min-height: 100vh;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h2 {
+    font-size: 42px;
+    font-weight: 300;
+    color: #333;
+}
+
+.breadcrumb {
+    color: #666;
+    font-size: 15px;
+}
+
+.popup-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.tab-header {
+    border-bottom: 1px solid #ddd;
+}
+
+.active-tab {
+    display: inline-block;
+    padding: 16px 25px;
+    border-top: 3px solid #3498db;
+    color: #3498db;
+    font-size: 22px;
+}
+
+.popup-grid {
+    padding: 60px 40px;
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px 45px;
+}
+
+.popup-grid button {
+
+    background: #3d91c3;
+    color: white;
+    border: none;
+
+    padding: 16px;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.popup-grid button:hover {
+    background: #2f7fae;
+}

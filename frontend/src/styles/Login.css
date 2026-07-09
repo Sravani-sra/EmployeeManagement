@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#d8dde6;
+}
+
+/* Whole Page */
+.login-page{
+    min-height:100vh;
+    background:#d8dde6;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding:30px 0;
+}
+
+/* Header */
+.login-header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.login-header h1{
+    font-size:58px;
+    font-weight:600;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.login-header h3{
+    font-size:20px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.login-header p{
+    font-size:18px;
+    margin:5px 0;
+}
+
+/* Yellow Box */
+
+.yellow-box{
+    margin:20px auto;
+    width:520px;
+    background:#fff59d;
+    border:1px solid #e6d85c;
+    padding:12px;
+    font-size:18px;
+    font-weight:bold;
+    text-align:center;
+}
+
+/* Login Card */
+
+.login-card{
+    width:480px;
+    background:#fff;
+    padding:35px;
+    box-shadow:0 2px 12px rgba(0,0,0,.18);
+}
+
+/* Title */
+
+.login-card h2{
+    text-align:center;
+    font-size:34px;
+    font-weight:300;
+    margin-bottom:30px;
+    color:#444;
+}
+
+/* Inputs */
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group input{
+    width:100%;
+    height:48px;
+    padding:0 15px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:2px;
+}
+
+/* Remember + Button */
+
+.remember-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+}
+
+.remember-left{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.remember-left input{
+    width:18px;
+    height:18px;
+}
+
+.remember-left label{
+    font-size:17px;
+}
+
+/* Login Button */
+
+.login-btn{
+    width:95px;
+    height:45px;
+    background:#2b8bc8;
+    color:#fff;
+    border:none;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#2277ad;
+}
+
+/* OR */
+
+.or{
+    text-align:center;
+    font-size:26px;
+    color:#666;
+    margin:25px 0;
+}
+
+/* Forgot Password */
+
+.forgot-btn{
+    width:100%;
+    height:45px;
+    background:#39559a;
+    color:white;
+    border:none;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.forgot-btn:hover{
+    background:#2f477f;
+}
+
+/* Admin Login */
+
+.admin-login{
+    text-align:center;
+    margin-top:20px;
+}
+
+.admin-login a{
+    color:#2b6cb0;
+    text-decoration:none;
+    font-size:17px;
+}
+
+.admin-login a:hover{
+    text-decoration:underline;
+}

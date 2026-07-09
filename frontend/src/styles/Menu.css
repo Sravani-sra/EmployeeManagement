@@ -1,0 +1,45 @@
+.menu-container{
+    display:flex;
+    align-items:flex-start;
+}
+
+.left-menu{
+    width:370px;
+}
+
+.right-menu{
+    width:220px;
+    margin-left:2px;
+}
+
+.menu-box{
+    background:#3f8fc4;
+    color:white;
+    text-align:center;
+    padding:18px;
+    font-size:28px;
+    border:1px solid #8db7d3;
+    cursor:pointer;
+}
+
+.menu-box.active{
+    background:#8fb8d4;
+    color:#21577b;
+}
+
+.tabs{
+    display:flex;
+}
+
+.tab{
+    padding:15px 40px;
+    border:none;
+    background:white;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.tab.active{
+    background:#3f8fc4;
+    color:white;
+}

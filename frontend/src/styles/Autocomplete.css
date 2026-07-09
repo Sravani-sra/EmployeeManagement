@@ -1,0 +1,89 @@
+.autocomplete-page{
+    padding:25px;
+    background:#edf1f5;
+    min-height:100vh;
+}
+
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.page-header h2{
+    font-size:48px;
+    font-weight:300;
+}
+
+.breadcrumb{
+    color:#666;
+    margin-top:20px;
+}
+
+.autocomplete-card{
+    background:#fff;
+    border:1px solid #ddd;
+}
+
+.tabs{
+    display:flex;
+}
+
+.tab{
+    padding:15px 30px;
+    border:none;
+    background:white;
+    cursor:pointer;
+    font-size:24px;
+}
+
+.tab.active{
+    background:#3b8ec2;
+    color:white;
+}
+
+.autocomplete-body{
+    padding:40px;
+}
+
+label{
+    display:block;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+input{
+    width:550px;
+    padding:12px;
+    font-size:18px;
+}
+
+.suggestions{
+    width:550px;
+    border:1px solid #ddd;
+}
+
+.suggestion-item{
+    padding:10px;
+    cursor:pointer;
+}
+
+.suggestion-item:hover{
+    background:#f2f2f2;
+}
+
+.tag-box{
+    width:550px;
+    border:1px solid #ccc;
+    display:flex;
+    flex-wrap:wrap;
+    padding:8px;
+}
+
+.tag{
+    background:#3b8ec2;
+    color:white;
+    padding:5px 10px;
+    border-radius:3px;
+    margin:4px;
+}

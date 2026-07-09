@@ -1,0 +1,10 @@
+.multiple-tabs-page {
+    width: 100%;
+    height: calc(100vh - 60px);
+}
+
+.multiple-tabs-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
